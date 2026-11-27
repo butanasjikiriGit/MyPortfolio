@@ -1,0 +1,1452 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: whitesmoke !important;
+}
+
+
+/* 
+
+COLOR PALETTE
+
+background: #030820
+border: #033D57
+content backround: #0C1D35
+font color: whitesmoke
+hover lighting: #60E7FA
+
+
+
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+/* Section splitter */
+.splitter {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.text-splitter {
+    font-size: 15px;
+    padding: 10px 30px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    background-color: #0C1D35;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+}
+
+body {
+    background-color: #030820;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Navbar CSS */
+#navbar {
+    background-color: rgba(3, 8, 32, 0.1) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: solid 1px #033D57;
+    position: sticky;
+    z-index: 2;
+    top: 0;
+}
+
+#navbar-logo {
+    margin-left: 16%;
+    font-weight: bolder;
+}
+
+#navbar-logo i {
+    font-weight: normal;
+    color: #60E7FA !important;
+}
+
+#navbar-link {
+    margin-left: auto;
+    margin-right: 20%;
+}
+
+#navbar-link li {
+    margin: 0px 10px;
+}
+
+
+
+
+
+
+
+
+
+
+/* Landing CSS */
+#row-landing {
+    border: solid 1px #1B4057;
+    background-color: #0C1D35;
+    margin: 100px 18% 0px 18%;
+    border-radius: 10px;
+    padding: 50px;
+}
+
+.description {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.profile {
+    background-color: #030820;
+    border: solid 1px #1B4057;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+}
+
+.text-landing1 {
+    padding: 5px 10px;
+    background-color: #030820;
+    border: solid 1px #1B4057;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 20px;
+    font-weight: bolder;
+    letter-spacing: 3px;
+}
+
+.text-landing2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.text-landing3 {
+    margin-bottom: 40px;
+}
+
+.inner-description {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.explore-button {
+    padding: 10px 20px;
+    background-color: #60E7FA;
+    color: #030820 !important;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.contact-button {
+    padding: 10px 20px;
+    background-color: #030820;
+    border: solid 1px #1B4057;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.resume-button {
+    padding: 10px 20px;
+    background-color: #030820;
+    border: solid 1px #1B4057;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.profile-picture {
+    width: 150px;
+    border-radius: 10px;
+    border: solid 3px #32788D;
+}
+
+.profile-name {
+    font-size: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.inner-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-icon {
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* project CSS */
+#projects {
+    margin-bottom: 100px;
+}
+
+#row-projects {
+    margin: 0px 18% 0px 18%;
+    padding: 20px;
+}
+
+.project-card {
+    border: solid 1px #1B4057;
+    background-color: #0C1D35;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.project-images {
+    height: 200px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.text-project1 {
+    margin: 20px 0px;
+    font-size: 20px;
+}
+
+.text-project2 {
+    font-size: 13px;
+    font-weight: 100;
+}
+
+.inner-project {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: solid 1px #033D57 !important;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.inner-project i {
+    font-size: 30px;
+}
+
+.view-repository {
+    padding: 5px 20px;
+    margin-top: 15px;
+    color: black !important;
+    border: solid 1px #033D57;
+    background-color: #60E7FA;
+    font-weight: bold;
+    font-size: 15px;
+    width: 100%;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.view-repository i {
+    color: black !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* skills CSS */
+#row-skills {
+    margin: 0px 18% 0px 18%;
+    padding: 20px;
+}
+
+.skill-card {
+    padding: 20px;
+    background-color: #0C1D35;
+    border-radius: 5px;
+    border: solid 1px #033D57;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.skill-card i {
+    color: #60E7FA !important;
+}
+
+.text-skills1 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.text-skills2 {
+    padding: 10px;
+    background-color: #030820;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.text-skills3 {
+    font-size: 12px;
+    margin: 0;
+}
+
+.text-skills4 {
+    font-size: 12px;
+    color: #60E7FA !important;
+    margin: 0;
+}
+
+hr {
+    width: 100%;
+}
+
+.inner-skills {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* tools CSS */
+#row-tools {
+    margin: 0px 18% 0px 18%;
+    padding: 20px;
+}
+
+.tool-card {
+    background-color: #0C1D35;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.tool-card i {
+    color: #60E7FA !important;
+}
+
+.text-tools1 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.inner-tools1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.inner-tools2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.tools-icon {
+    padding: 5px 10px;
+    border: solid 1px #033D57;
+    background-color: #030820;
+    border-radius: 10px;
+    margin: 0;
+}
+
+.text-tools2 {
+    font-size: 12px;
+    margin: 0;
+}
+
+.text-tools3 {
+    font-size: 12px;
+    color: #60E7FA !important;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* contact CSS */
+#row-contact {
+    margin: 0px 18% 0px 18%;
+    padding: 20px;
+}
+
+.contact-box {
+    background-color: #0C1D35;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inner-contact1 {
+    display: flex;
+    position: relative;
+    justify-content: start;
+    align-items: center;
+    padding: 10px;
+    gap: 15px;
+    width: 100%;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+}
+
+.inner-contact2 {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    width: 100%;
+}
+
+
+#contact-icon1 {
+    font-size: 30px;
+    color: #60E7FA !important;
+    margin-left: 2%;
+}
+
+#contact-icon2 {
+    font-size: 30px;
+    color: #60E7FA !important;
+    margin-left: auto;
+    margin-right: 2%;
+}
+
+#contact-icon3 {
+    color: black !important;
+}
+
+.text-contact2 {
+    margin: auto 0px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.text-contact3 {
+    margin: auto 0px;
+    font-size: 10px;
+    color: lightslategray !important;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.text-contact4 {
+    margin: auto 0px;
+    font-size: 12px;
+    color: cyan !important;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.text-contact5 {
+    margin: auto 0px;
+    font-size: 12px;
+    color: cyan !important;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.contact-map {
+    width: 100%;
+    height: 300px;
+    border-radius: 5px;
+}
+
+.contact-message {
+    width: 100%;
+    height: 300px;
+    border-radius: 5px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message-inner-box {
+    width: 100%;
+    position: relative;
+}
+
+.contact-input-box {
+    padding: 10px;
+    background-color: #0C1D35;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.contact-input-box:focus~.contact-label,
+.contact-input-box:not(:placeholder-shown)~.contact-label {
+    top: -12px;
+    padding: 5px;
+    background-color: #0C1D35;
+    font-size: 10px;
+    color: #60E7FA !important;
+}
+
+.text-area-box {
+    padding: 10px;
+    background-color: #0C1D35;
+    border: solid 1px #033D57;
+    border-radius: 5px;
+    height: 100px;
+    width: 100%;
+}
+
+.text-area-box:focus~.contact-label {
+    top: -12px;
+    padding: 5px;
+    background-color: #0C1D35;
+    font-size: 10px;
+    color: #60E7FA !important;
+}
+
+.contact-label {
+    color: lightslategray !important;
+    position: absolute;
+    font-size: 12px;
+    left: 10px;
+    top: 13px;
+    transition: .2s ease-in-out;
+}
+
+.contact-submit-button {
+    width: 100%;
+    border: solid 1px #033D57;
+    background-color: #60E7FA;
+    border-radius: 5px;
+    padding: 10px;
+    color: black !important;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+form {
+    display: contents;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer CSS */
+#row-footer {
+    background-color: #030820;
+    border-top: solid 1px #033D57;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-box i {
+    font-size: 30px;
+}
+
+.text-footer1 {
+    color: lightslategray !important;
+    margin-top: 1%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Max Hub Max Screen Size */
+@media screen and (min-width: 1024px) and (max-width: 1280px){
+
+
+    /* Splitter */
+    .splitter {
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .text-splitter {
+        font-size: 12px;
+        padding: 8px 25px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Navbar CSS */
+    #navbar {
+        background-color: rgba(3, 8, 32, 0.1) !important;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: solid 1px #033D57;
+        position: sticky;
+        z-index: 2;
+        padding: 5px !important;
+        top: 0;
+    }
+
+    #navbar-logo {
+        margin-left: 16%;
+        font-weight: bolder;
+    }
+
+    #navbar-logo i {
+        font-weight: normal;
+        color: #60E7FA !important;
+    }
+
+    #navbar-link {
+        margin-left: auto;
+        font-size: 13px;
+        margin-right: 20%;
+    }
+
+    #navbar-link li {
+        margin: 0px 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Landing CSS */
+    #row-landing {
+        margin: 80px 15% 0px 15%;
+    }
+
+    .text-landing1 {
+        padding: 5px 10px;
+        font-size: 8px;
+    }
+
+    .text-landing2 {
+        font-size: 35px;
+    }
+
+    .text-landing3 {
+        font-size: 15px;
+    }
+
+    .explore-button {
+        padding: 8px 20px;
+        font-size: 10px;
+    }
+
+    .contact-button {
+        padding: 8px 20px;
+        font-size: 10px;
+    }
+
+    .resume-button {
+        padding: 8px 20px;
+        font-size: 10px;
+    }
+
+    .profile-picture {
+        width: 100px;
+    }
+
+    .profile-name {
+        font-size: 18px;
+    }
+
+    .profile-icon {
+        font-size: 15px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Project CSS */
+    #row-projects {
+        margin: 0px 12% 0px 12%;
+    }
+
+    .text-project1 {
+        font-size: 18px;
+    }
+
+    .text-project2 {
+        font-size: 12px;
+    }
+
+    .inner-project {
+        gap: 25px;
+    }
+
+    .inner-project i {
+        font-size: 20px;
+    }
+
+    .view-repository {
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Skills CSS */
+    #row-skills {
+        margin: 0px 12% 0px 12%;
+    }
+
+    .text-skills1 {
+        font-size: 15px;
+    }
+
+    .text-skills2 {
+        font-size: 13px;
+    }
+
+    .text-skills3 {
+        font-size: 10px;
+    }
+
+    .text-skills4 {
+        font-size: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Tools CSS */
+    #row-tools {
+        margin: 0px 12% 0px 12%;
+    }
+
+    .text-tools1 {
+        font-size: 15px;
+    }
+
+    .text-tools2 {
+        font-size: 10px;
+    }
+
+    .text-tools3 {
+        font-size: 10px;
+    }
+
+    .tools-icon {
+        font-size: 13px;
+        border-radius: 5px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Contact CSS */
+    #row-contact {
+        margin: 0px 12% 0px 12%;
+    }
+
+    .text-contact1 {
+        font-size: 30px;
+    }
+
+    .text-contact2 {
+        font-size: 18px;
+    }
+
+    .text-contact3 {
+        font-size: 9px;
+    }
+
+    .text-contact4 {
+        font-size: 10px;
+    }
+
+    .text-contact5 {
+        font-size: 10px;
+    }
+
+    #contact-icon1 {
+        font-size: 25px;
+    }
+
+    #contact-icon2 {
+        font-size: 25px;
+    }
+
+    .contact-input-box {
+        font-size: 12px;
+    }
+
+    .contact-input-box:focus~.contact-label,
+    .contact-input-box:not(:placeholder-shown)~.contact-label {
+        font-size: 8px;
+    }
+
+    .contact-label {
+        top: 10px;
+        font-size: 12px;
+    }
+
+    .contact-submit-button {
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Footer CSS */
+    #row-footer {
+        padding: 10px;
+    }
+
+    .footer-box i {
+        font-size: 20px;
+    }
+
+    .text-footer1 {
+        font-size: 13px;
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ipad Mini Screen Size */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+
+
+    /* Splitter */
+    .splitter {
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .text-splitter {
+        font-size: 12px;
+        padding: 8px 25px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Navbar CSS */
+    #navbar {
+        background-color: rgba(3, 8, 32, 0.1) !important;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: solid 1px #033D57;
+        position: sticky;
+        z-index: 2;
+        padding: 5px !important;
+        top: 0;
+    }
+
+    #navbar-logo {
+        margin-left: 5%;
+        font-weight: bolder;
+    }
+
+    #navbar-logo i {
+        font-weight: normal;
+        color: #60E7FA !important;
+    }
+
+    #navbar-link {
+        margin-left: auto;
+        font-size: 13px;
+        margin-right: 20%;
+    }
+
+    #navbar-link li {
+        margin: 0px 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Landing CSS */
+    #row-landing {
+        margin: 80px 5% 0px 5%;
+        padding: 20px;
+    }
+
+    .text-landing1 {
+        padding: 5px 10px;
+        font-size: 7px;
+    }
+
+    .text-landing2 {
+        font-size: 25px;
+    }
+
+    .text-landing3 {
+        font-size: 10px;
+    }
+
+    .explore-button {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+    .contact-button {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+    .resume-button {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+    .profile-picture {
+        width: 100px;
+    }
+
+    .profile-name {
+        font-size: 15px;
+    }
+
+    .profile-icon {
+        font-size: 15px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Project CSS */
+    #row-projects {
+        margin: 0px 5% 0px 5%;
+    }
+
+    .text-project1 {
+        font-size: 15px;
+    }
+
+    .text-project2 {
+        font-size: 10px;
+    }
+
+    .inner-project {
+        gap: 25px;
+    }
+
+    .inner-project i {
+        font-size: 20px;
+    }
+
+    .view-repository {
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Skills CSS */
+    #row-skills {
+        margin: 0px 5% 0px 5%;
+    }
+
+    .skill-card {
+        margin-bottom: 10%;
+    }
+
+    .text-skills1 {
+        font-size: 15px;
+    }
+
+    .text-skills2 {
+        font-size: 10px;
+    }
+
+    .text-skills3 {
+        font-size: 10px;
+    }
+
+    .text-skills4 {
+        font-size: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Tools CSS */
+    #row-tools {
+        margin: 0px 5% 0px 5%;
+    }
+
+    .tool-card {
+        margin-bottom: 10%;
+    }
+
+    .text-tools1 {
+        font-size: 15px;
+    }
+
+    .text-tools2 {
+        font-size: 10px;
+    }
+
+    .text-tools3 {
+        font-size: 10px;
+    }
+
+    .tools-icon {
+        font-size: 13px;
+        border-radius: 5px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Contact CSS */
+    #row-contact {
+        margin: 0px 8% 0px 8%;
+    }
+
+    .contact-box {
+        margin-bottom: 5%;
+    }
+
+    .text-contact1 {
+        font-size: 25px;
+    }
+
+    .text-contact2 {
+        font-size: 15px;
+    }
+
+    .text-contact3 {
+        font-size: 9px;
+    }
+
+    .text-contact4 {
+        font-size: 10px;
+    }
+
+    .text-contact5 {
+        font-size: 10px;
+    }
+
+    #contact-icon1 {
+        font-size: 25px;
+    }
+
+    #contact-icon2 {
+        font-size: 25px;
+    }
+
+    .contact-input-box {
+        font-size: 12px;
+    }
+
+    .contact-input-box:focus~.contact-label,
+    .contact-input-box:not(:placeholder-shown)~.contact-label {
+        font-size: 8px;
+    }
+
+    .contact-label {
+        top: 10px;
+        font-size: 12px;
+    }
+
+    .contact-submit-button {
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Footer CSS */
+    #row-footer {
+        padding: 10px;
+    }
+
+    .footer-box i {
+        font-size: 20px;
+    }
+
+    .text-footer1 {
+        font-size: 13px;
+    }
+
+
+
+}
+
+
+
+
+
+@media (max-width: 440px){
+
+    #row-landing{
+        margin: 0px;
+        margin-top: 20px;
+        padding: 5px;
+    }
+
+    .description{
+        margin-top: 10px;
+    }
+
+    .explore-button{
+        padding: 0px 10px;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .contact-button{
+        padding: 0px 10px;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .resume-button{
+        padding: 0px 10px;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .text-landing2{
+        font-size: 20px;
+    }
+
+    .text-landing3{
+        font-size: 14px;
+    }
+
+    .profile-name{
+        font-size: 16px;
+    }
+
+   #row-projects{
+        margin: -10px;
+   }
+
+   #row-skills{
+        margin: -10px;
+   }
+
+   .skill-card{
+    margin-bottom: 10px;
+   }
+
+   #row-tools{
+        margin: -10px;
+   }
+
+   .tool-card{
+    margin-bottom: 10px;
+   }
+
+   #row-contact{
+        margin: -10px;
+   }
+
+   .contact-box{
+    margin-bottom: 10px;
+   }
+
+}
